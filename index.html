@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Model</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #337a03;
+            text-align: center;
+        }
+        h2, h1 {
+            color: #c7b002da;
+        }
+        p {
+            font-size: 18px;
+            color: #052efa;
+        }
+        button  {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 15px;
+            background-color: #4CAF50;
+        
+        }
+        button[type="submit"] {
+            background-color: #f48617;
+            color: rgb(1, 59, 95);
+            border: 15px solid #670222;
+        }
+        </style>
+</head>
+<body>
+    <h2>Fill out the form below:</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="favouriteteaminworldcup">Favorite Team in World Cup:</label>
+        <input type="text" id="favouriteteaminworldcup" name="favouriteteaminworldcup"><br><br>
+        <label for="favouriteplayerinworldcup">Favorite Player in World Cup:</label>
+        <input type="text" id="favouriteplayerinworldcup" name="favouriteplayerinworldcup"><br><br>
+        <label for="countrythatwon">Country that Won the World Cup:</label>
+        <input type="text" id="countrythatwon" name="countrythatwon"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h1>Welcome to my Document Object Model</h1>
+    <p id="message">A DOM is a tree-like structure that represents the HTML document.</p>
+    <button onclick="changeMessage()">Click me to change the message</button>     
+    <script>
+        function changeMessage() {
+            document.getElementById("message").innerHTML = "The message has been changed!";
+        }   
+       
+     </script>
+    
+</body>
+</html>
